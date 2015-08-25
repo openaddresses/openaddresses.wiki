@@ -7,7 +7,7 @@
 - [ ] [us-ny-westchester](http://giswww.westchestergov.com/wcgis/MunTaxParcels.htm)
 
 #### Existing open parcel resources
-
+* Many Northeastern US Towns are available here: http://www.caigisonline.com/ArcGIS/rest/services/
 * [Federal parcels](http://www.geocommunicator.gov/GeoComm/lsis_home/home/)
 * OKFdn has a list of US cities with open parcel data: http://us-city.census.okfn.org/dataset/parcels
 
