@@ -3,6 +3,7 @@
 - [ ] [us-ca-humboldt_county](http://humboldtgov.org/276/GIS-Data-Download)
 - [ ] [us-de](http://firstmap.gis.delaware.gov/arcgis/rest/services/PlanningCadastre/DE_Parcels/MapServer) (Kent, New Castle, Sussex Counties)
 - [ ] [us-il-macoupin](http://services2.bhamaps.com/arcgis/rest/services/AGS_macoupin_co_il_taxmap/MapServer/0)
+- [ ] [us-il-williamson](http://services2.bhamaps.com/arcgis/rest/services/AGS_williamson_co_il_taxmap/MapServer/0)
 - [ ] [us-la-acadia](http://gis.totaland.com/arcgis/rest/services/AcadiaTax/AcadiaTax/MapServer/2)
 - [ ] [us-ny-westchester](http://giswww.westchestergov.com/wcgis/MunTaxParcels.htm)
 
