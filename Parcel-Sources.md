@@ -5,6 +5,7 @@
 - [ ] [us-il-macoupin](http://services2.bhamaps.com/arcgis/rest/services/AGS_macoupin_co_il_taxmap/MapServer/0)
 - [ ] [us-il-williamson](http://services2.bhamaps.com/arcgis/rest/services/AGS_williamson_co_il_taxmap/MapServer/0)
 - [ ] [us-la-acadia](http://gis.totaland.com/arcgis/rest/services/AcadiaTax/AcadiaTax/MapServer/2)
+- [ ] [us-mn-chippewa](http://www.co.chippewa.mn.us/arcgis/rest/services/public_LINK/MapServer/21)
 - [ ] [us-ny-westchester](http://giswww.westchestergov.com/wcgis/MunTaxParcels.htm)
 
 #### Existing open parcel resources
