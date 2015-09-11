@@ -5,6 +5,7 @@
 - [ ] [us-il-macoupin](http://services2.bhamaps.com/arcgis/rest/services/AGS_macoupin_co_il_taxmap/MapServer/0)
 - [ ] [us-il-williamson](http://services2.bhamaps.com/arcgis/rest/services/AGS_williamson_co_il_taxmap/MapServer/0)
 - [ ] [us-la-acadia](http://gis.totaland.com/arcgis/rest/services/AcadiaTax/AcadiaTax/MapServer/2)
+- [ ] [us-ms-city_of_pelahatchie] (http://gis.cmpdd.org/arcgis/rest/services/Rankin/Pelahatchie/MapServer/16)
 - [ ] [us-nc-randolph](http://www.co.randolph.nc.us/gis/gisData//parcels.zip)
 - [ ] [us-ny-westchester](http://giswww.westchestergov.com/wcgis/MunTaxParcels.htm)
 
