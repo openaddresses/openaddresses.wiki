@@ -3,7 +3,8 @@ One of the best ways to contribute to OpenAddresses is to maintain your own fork
 To keep your own fork in sync, one easy method is to maintain a local copy, pull changes from the master as an upstream remote, then push to your own github repo. This will maintain local changes (additions) without overwriting them. 
 
 1. fork openaddresses to your own repository
-2. on your local machine, clone it with ```git clone https://github.com/<yourusername>/openaddresses.git```
+2. on your local machine, clone it with 
+```git clone https://github.com/<yourusername>/openaddresses.git```
 3. ```cd openaddresses```
 
 Then, to execute an update once some commits have been applied to the original repository:
