@@ -7,6 +7,7 @@
 - [ ] [us-la-acadia](http://gis.totaland.com/arcgis/rest/services/AcadiaTax/AcadiaTax/MapServer/2)
 - [ ] [us-ms-city_of_pelahatchie] (http://gis.cmpdd.org/arcgis/rest/services/Rankin/Pelahatchie/MapServer/16)
 - [ ] [us-nc-randolph](http://www.co.randolph.nc.us/gis/gisData//parcels.zip)
+- [ ] [us-nj-city_of_newark](http://njgin.ci.newark.nj.us/arcgis/rest/services/CityBaseMap/8Parcels/MapServer/0)
 - [ ] [us-ny-westchester](http://giswww.westchestergov.com/wcgis/MunTaxParcels.htm)
 
 #### Existing open parcel resources
