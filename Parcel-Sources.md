@@ -10,6 +10,7 @@
 - [ ] [us-nj-city_of_newark](http://njgin.ci.newark.nj.us/arcgis/rest/services/CityBaseMap/8Parcels/MapServer/0)
 - [ ] [us-ny-westchester](http://giswww.westchestergov.com/wcgis/MunTaxParcels.htm)
 - [ ] [us-pa-allegheny](http://www.pasda.psu.edu/data/alleghenycounty/AlleghenyCounty_Parcels201510.zip)
+- [ ] [us-or-columbia](http://www.co.columbia.or.us/departments/assessors-office/assessors-gis-data)
 
 #### Existing open parcel resources
 * Many Northeastern US Towns are available here: http://www.caigisonline.com/ArcGIS/rest/services/
