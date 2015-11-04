@@ -9,6 +9,7 @@
 - [ ] [us-nc-randolph](http://www.co.randolph.nc.us/gis/gisData//parcels.zip)
 - [ ] [us-nj-city_of_newark](http://njgin.ci.newark.nj.us/arcgis/rest/services/CityBaseMap/8Parcels/MapServer/0)
 - [ ] [us-ny-westchester](http://giswww.westchestergov.com/wcgis/MunTaxParcels.htm)
+- [ ] [us-pa-allegheny](http://www.pasda.psu.edu/data/alleghenycounty/AlleghenyCounty_Parcels201510.zip)
 
 #### Existing open parcel resources
 * Many Northeastern US Towns are available here: http://www.caigisonline.com/ArcGIS/rest/services/
