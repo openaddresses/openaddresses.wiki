@@ -44,7 +44,7 @@
 - [Maricopa County, AZ] (http://gis.maricopa.gov/HomePage/Application/sales.html)
 - [Flagstaff County, AZ] (http://www.flagstaff.az.gov/index.aspx?nid=1720)
 - [City of Fairfax, VA] (http://www.fairfaxva.gov/government/information-technology/geographic-information-system)
-- [Olmsted County, MN] $1200 one-time fee (https://webapp.co.olmsted.mn.us/shoppingcart/site/Planning/GIS/DataCatalog/product.aspx?Cid=48&Pid=34)
+- [Olmsted County, MN] (https://webapp.co.olmsted.mn.us/shoppingcart/site/Planning/GIS/DataCatalog/product.aspx?Cid=48&Pid=34) $1200 one-time fee 
 - [Oakland County, MI](https://gis.oakgov.com/PropertyGateway/Home.mvc) ($10/MB!!!!!)
 
 ## United Kingdom
