@@ -46,6 +46,7 @@
 - [City of Fairfax, VA] (http://www.fairfaxva.gov/government/information-technology/geographic-information-system)
 - [Olmsted County, MN] (https://webapp.co.olmsted.mn.us/shoppingcart/site/Planning/GIS/DataCatalog/product.aspx?Cid=48&Pid=34) $1200 one-time fee 
 - [Oakland County, MI](https://gis.oakgov.com/PropertyGateway/Home.mvc) ($10/MB!!!!!)
+- [El Paso County, CO](http://adm.elpasoco.com/InformationTechnologies/GeographicInformationSystems/Pages/LicensedDataCatalogparceldata.aspx)
 
 ## United Kingdom
 
