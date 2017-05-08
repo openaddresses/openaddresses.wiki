@@ -9,7 +9,7 @@ To keep your own fork in sync, one easy method is to maintain a local copy, pull
 
 Then, to execute an update once some commits have been applied to the original repository:
 ```
-git add remote upstream https://github.com/openaddresses.git
+git remote add upstream https://github.com/openaddresses/openaddresses.git
 git fetch upstream
 git merge upstream/master origin/master
 git push
