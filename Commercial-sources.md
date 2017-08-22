@@ -52,3 +52,8 @@
 ## United Kingdom
 
 - [Scotland](http://www.onescotlandgazetteer.org.uk/index.php/accessing-the-gazetteer)
+
+## Germany
+
+- https://grundbuchauszug.info/
+- http://katasteramt.org/
