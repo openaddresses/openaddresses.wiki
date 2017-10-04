@@ -17,7 +17,7 @@
 * [Federal parcels](http://www.geocommunicator.gov/GeoComm/lsis_home/home/)
 * OKFdn has a list of US cities with open parcel data: http://us-city.census.okfn.org/dataset/parcels
 * Boulder County, Colorado [Parcels](http://gis.bouldercounty.opendata.arcgis.com/datasets/89ae49d4ddf246388ee5f5e952aa84db_0) and [CSV with Addresses and Parcel ID](http://webpubapps.bouldercounty.org/Assessor/ASR_PublicDataFiles/Owner_Address.csv) [General Info](http://www.bouldercounty.org/dept/assessor/pages/propertydatadownload.aspx)
-* Adair County, Iowa (https://adamsgis.integritygis.com/H5/Index.html?viewer=adams)
+* Adams County, Iowa (https://adamsgis.integritygis.com/H5/Index.html?viewer=adams)
 
 #### Checked but not very promising: 
 * Fairview Industries has a [map of parcel data](http://fairview-industries.com/page7/page7.html) but iandees [reports](https://github.com/openaddresses/machine/issues/77#issuecomment-77898280) on 2015/03/09 that many of the URLs 404
