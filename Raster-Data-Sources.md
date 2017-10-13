@@ -2,6 +2,7 @@
 - [ ] [us-fl-bradford](http://www.bradfordappraiser.com/GIS/Search_F.asp?GIS)
 - [ ] [us-fl-levy](http://qpublic6.qpublic.net/qpmap4/map.php?county=fl_levy&layers=parcels+parcel_sales+roads&mapmode%22)
 - [ ] [us-fl-sumter](http://www.sumtergis.com/gis/)
+- [ ] [us-ia-black_hawk](http://www2.co.black-hawk.ia.us/website/bhmap/viewer.htm)
 - [ ] [us-pa-york](http://gis.york-county.org/)
 - [ ] [us-pa-lycoming](http://lycomap.lyco.org/)
 - [ ] [us-pa-schuylkill](http://www.co.schuylkill.pa.us/)
