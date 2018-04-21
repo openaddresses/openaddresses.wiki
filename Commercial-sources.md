@@ -1,3 +1,5 @@
+(See also several [tickets describing paid sources](https://github.com/openaddresses/openaddresses/labels/Paid%20Source))
+
 ## New Zealand
 
 - [New Zealand Post](https://www.nzpost.co.nz/business/direct-marketing/direct-marketing-products-services/quality-addressing/postal-address-file-paf) is a state-owned company that holds copyright over the link between addresses and postcodes. The CC-licensed address register maintained by LINZ (no postcodes) has already been imported as a source for this project. The license for those using the postcode file linked above is restrictive in that any re-use requires payment of a further fee to the original provider of the data, ie NZ Post.
