@@ -1,4 +1,6 @@
-(See also several [tickets describing paid sources](https://github.com/openaddresses/openaddresses/labels/Paid%20Source))
+(See also several [tickets describing paid sources](https://github.com/openaddresses/openaddresses/labels/Paid%20Source)), which often allow commercial use and redistribution. 
+
+The sources listed here are generally NOT in OpenAddresses because they require a license and/or $$$.
 
 ## New Zealand
 
@@ -21,6 +23,8 @@
 - [Nova Scotia] (http://www.novascotia.ca/snsmr/access/land/land-services-information/ask-data.asp)
 
 ## United States
+
+NOTE: At least one of these is a paid source and does allow commercial use. This probably applies to most USA sources in this list. Verify!
 
 - [us-fl-broward](http://www.bcpa.net/InfoBroward.asp) - available for a fee (according to [GIS site](http://gis.broward.org/GISData.htm))
 - [us-fl-desoto](http://www.desotopa.com/Download_Data.asp) - $75 password protected .zip
