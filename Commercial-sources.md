@@ -1,3 +1,5 @@
+This page lists potential commercial sources that could optionally be paired with the "open" data that OpenAddresses indexes.
+
 (See also several [tickets describing paid sources](https://github.com/openaddresses/openaddresses/labels/Paid%20Source)), which often allow commercial use and redistribution. 
 
 The sources listed here are generally NOT in OpenAddresses because they require a license and/or $$$.
