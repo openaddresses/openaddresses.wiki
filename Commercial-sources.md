@@ -22,7 +22,7 @@ The sources listed here are generally NOT in OpenAddresses because they require 
 
 ## Canada
 
-- [Nova Scotia] (http://www.novascotia.ca/snsmr/access/land/land-services-information/ask-data.asp)
+- [Nova Scotia](http://www.novascotia.ca/snsmr/access/land/land-services-information/ask-data.asp)
 
 ## United States
 
