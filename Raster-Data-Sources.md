@@ -123,4 +123,4 @@
 - [ ] [us-az-apache](http://gis.co.apache.az.us/mapserver2014/mapviewerajax/?WEBLAYOUT=Library://Steve/Web+layouts/ApacheCounty.WebLayout&LOCALE=en&USERNAME=Anonymous)
 - [ ] [us-ar-benton](http://gis.bentoncountyar.gov/Parcels/index.html?GalleryPage)
 - [ ] [us-wi-milwaukee](http://city.milwaukee.gov/DownloadMapData3497.htm)
-- [ ] [us-sd-aberdeen] (https://gis.aberdeen.sd.us/downloads/atlas/AddressZoning/FullAddressZoningAtlas.pdf)
+- [ ] [us-sd-aberdeen](https://gis.aberdeen.sd.us/downloads/atlas/AddressZoning/FullAddressZoningAtlas.pdf)
