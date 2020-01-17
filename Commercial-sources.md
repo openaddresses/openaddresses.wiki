@@ -4,6 +4,19 @@ This page lists potential commercial sources that could optionally be paired wit
 
 The sources listed here are generally NOT in OpenAddresses because they require a license and/or $$$.
 
+## Canada
+
+- [Nova Scotia](http://www.novascotia.ca/snsmr/access/land/land-services-information/ask-data.asp)
+
+## Germany
+
+- https://grundbuchauszug.info/
+- http://katasteramt.org/
+
+## Ireland
+ - [Eircode](https://www.eircode.ie/business/business-overview) was Ireland's first public database of unique identifiers for all addresses. The database is commercially licensed and does not currently have any open data exemptions.
+ - [GeoDirectory](https://www.geodirectory.ie/) has a commercial database of addresses which they claim is the most comprehensive and accurate source of address and location information in Ireland.
+
 ## New Zealand
 
 - [New Zealand Post](https://www.nzpost.co.nz/business/direct-marketing/direct-marketing-products-services/quality-addressing/postal-address-file-paf) is a state-owned company that holds copyright over the link between addresses and postcodes. The CC-licensed address register maintained by LINZ (no postcodes) has already been imported as a source for this project. The license for those using the postcode file linked above is restrictive in that any re-use requires payment of a further fee to the original provider of the data, ie NZ Post.
@@ -20,9 +33,9 @@ The sources listed here are generally NOT in OpenAddresses because they require 
 
 - [Singapore](https://github.com/openaddresses/openaddresses/issues/197)
 
-## Canada
+## United Kingdom
 
-- [Nova Scotia](http://www.novascotia.ca/snsmr/access/land/land-services-information/ask-data.asp)
+- [Scotland](http://www.onescotlandgazetteer.org.uk/index.php/accessing-the-gazetteer)
 
 ## United States
 
@@ -56,12 +69,3 @@ NOTE: At least one of these is a paid source and does allow commercial use. This
 - [Brown County, MN](http://www.co.brown.mn.us/images/stories/Departments/Auditor/feeschedule.pdf) $300 one-time fee 
 - [Oakland County, MI](https://gis.oakgov.com/PropertyGateway/Home.mvc) ($10/MB!!!!!)
 - [El Paso County, CO](http://adm.elpasoco.com/InformationTechnologies/GeographicInformationSystems/Pages/LicensedDataCatalogparceldata.aspx)
-
-## United Kingdom
-
-- [Scotland](http://www.onescotlandgazetteer.org.uk/index.php/accessing-the-gazetteer)
-
-## Germany
-
-- https://grundbuchauszug.info/
-- http://katasteramt.org/
