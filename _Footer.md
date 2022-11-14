@@ -1,1 +1,0 @@
-Modisi, Sulawesi Utara, Indonesia
